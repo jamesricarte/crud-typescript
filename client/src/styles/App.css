@@ -1,0 +1,9 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+td,
+th {
+  padding: 8px;
+  border: 1px black solid;
+}
